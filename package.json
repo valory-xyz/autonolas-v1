@@ -54,6 +54,16 @@
     "follow-redirects": ">=1.16.0",
     "handlebars": ">=4.7.10",
     "lodash": ">=4.18.0",
-    "undici": "^6.29.2"
+    "undici": "^6.29.2",
+    "cross-spawn": "^7.1.0",
+    "qs": "^6.16.1",
+    "fast-uri": "^3.1.8",
+    "serialize-javascript": "^7.1.3",
+    "brace-expansion": "^2.1.7",
+    "hardhat/ws": "^7.5.11",
+    "**/@ethersproject/providers/ws": "^8.21.0",
+    "**/@types/minimatch/minimatch": "^11.0.1",
+    "solidity-coverage/semver": "^7.8.6",
+    "solhint/semver": "^7.8.6"
   }
 }

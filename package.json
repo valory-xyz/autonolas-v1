@@ -50,10 +50,10 @@
     "solhint": "^3.6.2"
   },
   "resolutions": {
-    "axios": ">=1.16.0",
+    "axios": ">=1.21.0",
     "follow-redirects": ">=1.16.0",
-    "handlebars": ">=4.7.9",
+    "handlebars": ">=4.7.10",
     "lodash": ">=4.18.0",
-    "undici": "^6.24.0"
+    "undici": "^6.29.2"
   }
 }

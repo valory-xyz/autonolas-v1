@@ -62,7 +62,7 @@
     "brace-expansion": "^2.1.7",
     "hardhat/ws": "^7.5.11",
     "**/@ethersproject/providers/ws": "^8.21.0",
-    "**/@types/minimatch/minimatch": "^11.0.1",
+    "**/@types/minimatch/minimatch": "^11.0.25",
     "solidity-coverage/semver": "^7.8.6",
     "solhint/semver": "^7.8.6"
   }
